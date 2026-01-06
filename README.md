@@ -25,6 +25,12 @@ sets and provides REST API endpoints for easy integration.
 
 ---
 
+# Project URL
+
+https://roadmap.sh/projects/realtime-leaderboard-system
+
+---
+
 ## Rest API Structure
 
 The web application consists of 3 modules:
