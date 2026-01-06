@@ -1,0 +1,10 @@
+*venv*
+*.idea
+.env*
+*.sh
+*.pem
+/src/models.py
+/storage/
+/redis-data/
+/db
+/database/models.py
